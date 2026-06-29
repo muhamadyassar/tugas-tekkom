@@ -1,0 +1,11 @@
+// Program partamo dalam PadangC
+// Manampilkan salam jo berhitung saderhana
+
+tampuah("Salamaik datang di PadangC!");
+
+buek namo = "Siti";
+tampuah(namo);
+
+buek umua = 20;
+buek tahun_lahia = 2024 - umua;
+tampuah(tahun_lahia);

@@ -1,0 +1,35 @@
+// Kalkulator saderhana jo PadangC
+
+buek a = 15;
+buek b = 4;
+
+buek tambah = a + b;
+buek kurang = a - b;
+buek kali   = a * b;
+buek bagi   = a / b;
+
+tampuah("=== Kalkulator PadangC ===");
+tampuah(tambah);
+tampuah(kurang);
+tampuah(kali);
+tampuah(bagi);
+
+// Hitung 1 sampai 10
+buek n = 1;
+tampuah("Angko 1 sampai 10:");
+salamo (n <= 10) {
+    tampuah(n);
+    n = n + 1;
+}
+
+// Percabangan nilai
+buek nilai = 85;
+kalau (nilai >= 90) {
+    tampuah("Predikat: A - Sangaik Rancak");
+} indak {
+    kalau (nilai >= 75) {
+        tampuah("Predikat: B - Rancak");
+    } indak {
+        tampuah("Predikat: C - Cukuik");
+    }
+}
